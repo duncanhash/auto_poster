@@ -1,0 +1,16 @@
+# =============================
+#1. secrets & environmental variables
+# =============================
+.env
+token.json
+tiktok_token.json
+client_secret.json
+post.json
+
+
+# ==============================
+2.dependencies & Buildoutputs
+# ==============================
+node_modules/
+queue/
+posted/

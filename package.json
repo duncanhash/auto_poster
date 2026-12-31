@@ -1,0 +1,20 @@
+{
+  "name": "syntaxbunny-poster",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "post": "node post.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "cloudinary": "^2.12.0",
+    "dotenv": "^18.0.10",
+    "googleapis": "^191.0.0"
+  }
+}
